@@ -1,3 +1,3 @@
-# R de JECS
+# Main page
 
 Welcome to the R de JECS wiki!
